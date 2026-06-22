@@ -88,7 +88,7 @@ export default function LoginPage() {
           <span className="text-sm text-gray-500 mb-2">Password</span>
           <input
             type="password"
-            className="w-full border p-2 rounded-lg text-gray-500 mt-3 focus:ring-2 focus:ring-blue-400"
+            className="w-full border p-2 rounded-lg text-gray-500 focus:ring-2 focus:ring-blue-400"
             placeholder="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}

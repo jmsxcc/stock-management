@@ -81,7 +81,7 @@ export default function SignupPage() {
         <div className="mb-4">
           <span className="text-sm text-gray-500">Username</span>
           <input
-            className="w-full border p-2 rounded-lg text-gray-500 mt-3"
+            className="w-full border p-2 rounded-lg text-gray-500"
             placeholder="Username"
             value={username}
             onChange={(e) => setUsername(e.target.value)}
@@ -95,7 +95,7 @@ export default function SignupPage() {
           <span className="text-sm text-gray-500">Password</span>
           <input
             type="password"
-            className="w-full border p-2 rounded-lg text-gray-500 mt-3"
+            className="w-full border p-2 rounded-lg text-gray-500"
             placeholder="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
